@@ -1,96 +1,167 @@
-Autonomous Vision: Lane and Vehicle Detection System 🚗👁️
-📌 Abstract
-This project presents a real-time lane and vehicle detection system for autonomous driving applications. The system combines classical computer vision techniques with machine learning and deep learning models to achieve accurate perception in diverse driving conditions.
+# 🚗 Autonomous Vision: Lane and Vehicle Detection System
 
-Lane detection is performed using gradient and color thresholding, perspective transformation, and polynomial curve fitting. Vehicle detection is implemented using Histogram of Oriented Gradients (HOG) features and Support Vector Machine (SVM) classification, along with deep learning models such as YOLO and Faster R-CNN.
+## 📌 Overview
 
-The system demonstrates high accuracy and real-time performance across multiple real-world datasets.
+This project presents a **real-time lane and vehicle detection system** designed for autonomous driving applications. It combines **classical computer vision techniques** with **machine learning and deep learning models** to achieve high accuracy and robust performance under varying road conditions.
 
-🎯 Problem Statement
-Autonomous vehicles require robust perception systems to:
+---
 
-Detect lane boundaries accurately
-Identify surrounding vehicles
-Operate efficiently in real-time environments
-Traditional methods fail in complex conditions like shadows, occlusions, and poor lighting. This project aims to build a hybrid detection system that improves robustness and accuracy.
+## 🎯 Problem Statement
 
-🧠 Methodology
-1. Lane Detection
-Camera Calibration & Image Undistortion
-Gradient Thresholding (Sobel Operator)
-Color Thresholding (HLS / HSV)
-Perspective Transformation (Bird’s Eye View)
-Polynomial Curve Fitting
-2. Vehicle Detection
-Feature Extraction (HOG, Color Histogram, Spatial Binning)
-Classification using Support Vector Machine (SVM)
-Sliding Window Search
-Heatmap Filtering for False Positive Reduction
-3. Deep Learning Integration
-YOLO (You Only Look Once)
-Faster R-CNN
-Semantic Segmentation (DeepLabV3+)
-4. Sensor Fusion
-LiDAR (Depth Detection)
-Radar (Velocity Detection)
-Kalman Filter for Data Fusion
-🛠️ Technologies Used
-Python
-OpenCV
-Machine Learning (SVM)
-Deep Learning (YOLO, CNNs)
-Image Processing Techniques
-📂 Project Structure
-Autonomous-vision/
- ├── src/                     # Source code
- ├── models/                  # Trained models
- ├── dataset/                 # Dataset (if any)
- ├── README.md
- ├── Research_Paper.pdf
- ├── Report.docx
-▶️ How to Run
-Clone the repository git clone https://github.com/kumargarg82561/COOP.git
+Autonomous vehicles require reliable perception systems to:
 
-Navigate to project folder cd Autonomous-vision
+* Detect lane boundaries accurately
+* Identify surrounding vehicles
+* Perform efficiently in real-time environments
 
-Install dependencies pip install -r requirements.txt
+Traditional approaches often fail in:
 
-Run the project python main.py
+* Low-light conditions
+* Shadows and occlusions
+* Complex traffic scenarios
 
-📊 Results & Performance
-Lane Detection Accuracy: ~95% (daytime)
+This project proposes a **hybrid detection system** to overcome these challenges.
 
-Lane Detection Accuracy: ~88% (challenging conditions)
+---
 
-Vehicle Detection Precision: ~92%
+## 🧠 Methodology
 
-Real-time Performance:
+### 🚧 Lane Detection
 
-Lane Detection: ~45 FPS
-Vehicle Detection: ~30 FPS
-📈 Evaluation Metrics
-Precision
-Recall
-F1-Score
-Intersection over Union (IoU)
-Frames Per Second (FPS)
-🚀 Future Scope
-Improve real-time performance using GPU optimization
-Implement lightweight models (MobileNet, EfficientNet)
-Enhance detection in low-light and adverse weather
-Apply transformer-based vision models
-Improve multi-sensor fusion techniques
-📄 Research Paper
-The detailed research work is included in this repository:
+* Camera Calibration & Image Undistortion
+* Gradient Thresholding (Sobel Operator)
+* Color Thresholding (HLS / HSV)
+* Perspective Transformation (Bird’s Eye View)
+* Polynomial Curve Fitting
 
-Problem formulation
-Methodology
-Experimental results
-Comparative analysis
-👨‍💻 Authors
-Kumar Garg
-Kunal Sharma
-B.E. Computer Science Engineering Chitkara University
+### 🚙 Vehicle Detection
 
-📬 Acknowledgment
-We would like to express our gratitude to our faculty mentors and Chitkara University for their guidance and support in completing this project.
+* Feature Extraction (HOG, Color Histogram, Spatial Binning)
+* Classification using Support Vector Machine (SVM)
+* Sliding Window Technique
+* Heatmap Filtering for False Positives
+
+### 🤖 Deep Learning Integration
+
+* YOLO (You Only Look Once)
+* Faster R-CNN
+* Semantic Segmentation (DeepLabV3+)
+
+### 🔗 Sensor Fusion (Conceptual)
+
+* LiDAR (Depth Detection)
+* Radar (Velocity Detection)
+* Kalman Filter for Data Fusion
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* OpenCV
+* Machine Learning (SVM)
+* Deep Learning (YOLO, CNNs)
+* Image Processing Techniques
+
+---
+
+## 📂 Project Structure
+
+```
+Autonomous-Vision-Lane-and-Vehicle-Detection-System/
+│── src/                # Source code  
+│── models/             # Trained models  
+│── dataset/            # Dataset (if any)  
+│── README.md  
+│── Paper_Report.docx  
+│── reserch paper.pdf  
+│── Proof.pdf  
+│── PPTRP.pptx  
+```
+
+---
+
+## ▶️ How to Run
+
+### 1️⃣ Clone the Repository
+
+```
+git clone https://github.com/kumargarg82561/Autonomous-Vision-Lane-and-Vehicle-Detection-System_2210991820_2210991826.git
+```
+
+### 2️⃣ Navigate to Project Folder
+
+```
+cd Autonomous-Vision-Lane-and-Vehicle-Detection-System_2210991820_2210991826
+```
+
+### 3️⃣ Install Dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 4️⃣ Run the Project
+
+```
+python main.py
+```
+
+---
+
+## 📊 Results & Performance
+
+* Lane Detection Accuracy: ~95% (daytime)
+* Lane Detection Accuracy: ~88% (challenging conditions)
+* Vehicle Detection Precision: ~92%
+
+### ⚡ Performance
+
+* Lane Detection: ~45 FPS
+* Vehicle Detection: ~30 FPS
+
+---
+
+## 📈 Evaluation Metrics
+
+* Precision
+* Recall
+* F1-Score
+* Intersection over Union (IoU)
+* Frames Per Second (FPS)
+
+---
+
+## 🚀 Future Scope
+
+* GPU optimization for real-time performance
+* Lightweight models (MobileNet, EfficientNet)
+* Improved low-light detection
+* Transformer-based vision models
+* Advanced multi-sensor fusion
+
+---
+
+## 📄 Research Work
+
+This repository includes:
+
+* Problem formulation
+* Methodology
+* Experimental results
+* Comparative analysis
+
+---
+
+## 👨‍💻 Authors
+
+* **Kumar Garg**
+* **Kunal Sharma**
+  B.E. Computer Science Engineering
+  Chitkara University
+
+---
+
+## 📬 Acknowledgment
+
+We sincerely thank our faculty mentors and **Chitkara University** for their guidance and support in completing this project.
